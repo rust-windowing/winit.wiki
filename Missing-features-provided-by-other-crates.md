@@ -51,7 +51,7 @@ This is a list of features and related crates outside [the scope of winit](https
 
 ## winit + Vulkan
 
-### [vulkano](https://vulkano.rs/) — Safe and rich Rust wrapper around the Vulkan API
+### [vulkano](https://vulkano.rs/) — Safe wrapper around the Vulkan API
 
 [![crates.io](https://img.shields.io/crates/v/vulkano.svg)](https://crates.io/crates/vulkano)
 [![lib.rs](https://img.shields.io/badge/lib.rs-vulkano-%2384f.svg)](https://lib.rs/crates/vulkano)
