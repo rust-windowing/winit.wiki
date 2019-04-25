@@ -75,7 +75,7 @@ This is a list of features and related crates outside [the scope of winit](https
 [![GitHub last commit](https://img.shields.io/github/last-commit/gfx-rs/gfx.svg?logo=github)](https://github.com/gfx-rs/gfx)
 ![License](https://img.shields.io/crates/l/gfx-hal.svg)
 
-### gfx-backend-vulkan — Vulkan backend for [gfx-rs](https://github.com/gfx-rs/gfx)
+### gfx-backend-vulkan — Vulkan backend for gfx-hal
 
 [![crates.io](https://img.shields.io/crates/v/gfx-backend-vulkan.svg)](https://crates.io/crates/gfx-backend-vulkan)
 [![lib.rs](https://img.shields.io/badge/lib.rs-gfx--backend--vulkan-%2384f.svg)](https://lib.rs/crates/gfx-backend-vulkan)
