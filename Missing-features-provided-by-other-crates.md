@@ -21,7 +21,7 @@ This is a list of features and related crates outside [the scope of winit](https
 [![GitHub last commit](https://img.shields.io/github/last-commit/PistonDevelopers/conrod.svg?logo=github)](https://github.com/PistonDevelopers/conrod/tree/master/backends/conrod_winit)
 ![License](https://img.shields.io/crates/l/conrod_winit.svg)
 
-### imgui — Bindings for dear imgui
+### imgui — Bindings for [dear imgui](https://github.com/ocornut/imgui)
 
 [![crates.io](https://img.shields.io/crates/v/imgui.svg)](https://crates.io/crates/imgui)
 [![lib.rs](https://img.shields.io/badge/lib.rs-imgui-%2384f.svg)](https://lib.rs/crates/imgui)
