@@ -132,5 +132,6 @@ GTK+ provides its own windowing facilities.
 -   https://github.com/rust-unofficial/awesome-rust/blob/master/README.md#gui.
 -   https://areweguiyet.com/ – does not list winit and glutin yet.
 -   https://rust-lang-nursery.github.io/rust-cookbook/  – has no GUI programming section yet.
+-   https://www.reddit.com/r/rust/comments/bhrp4z/rust_gui_comparison/
 
 (TODO: Maybe add links to some recent and interesting discussions on the Rust forums and Reddit.)
