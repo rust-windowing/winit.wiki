@@ -1,5 +1,12 @@
 This is a list of features and related crates outside [the scope of winit](https://github.com/rust-windowing/winit/blob/master/FEATURES.md) – features that newcomers to winit might expect to be provided by winit itself, and crates that fit well together with winit.
 
+[GUI programming](#gui-programming) \
+[winit + OpenGL](#winit--opengl) \
+[winit + Vulkan](#winit--vulkan) \
+[winit++](#winit) \
+[(WIP) Features omitted from winit 1.0](#wip-features-omitted-from-winit-10) \
+[Resources related to Rust GUI programming](#resources-related-to-rust-gui-programming)
+
 
 # GUI programming
 
