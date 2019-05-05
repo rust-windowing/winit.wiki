@@ -27,7 +27,7 @@ Bindings for [dear imgui](https://github.com/ocornut/imgui).
 winit support code for imgui.
 
 
-## [GTK+](https://www.gtk.org/) based libraries
+## (non-winit) [GTK+](https://www.gtk.org/) based libraries
 
 These do _not_ use winit, as GTK+ provides its own windowing facilities. GTK+ itself is licensed under the [GNU LGPL 2.1+](https://gitlab.gnome.org/GNOME/gtk#licensing-terms) (see [COPYING](https://gitlab.gnome.org/GNOME/gtk/blob/master/COPYING)).
 
@@ -42,7 +42,7 @@ Bindings for GTK+.
 GTK+-based GUI library inspired by Elm.
 
 
-## [Qt](https://www.qt.io/) based libraries
+## (non-winit) [Qt](https://www.qt.io/) based libraries
 
 Qt provides its own windowing facilities. Crates based on Qt therefore do _not_ use winit. For details on Qt licensing, see https://www.qt.io/licensing/.
 
@@ -98,6 +98,7 @@ tinyfiledialogs also provides platform-native dialogs unrelated to files, such a
 -   Crates in category "GUI" on [crates.io](https://crates.io/categories/gui) and [lib.rs](https://lib.rs/gui).
 -   Crates using keyword "GUI" on [crates.io](https://crates.io/keywords/gui) and [lib.rs](https://lib.rs/keywords/gui).
 -   https://github.com/rust-unofficial/awesome-rust/blob/master/README.md#gui.
+-   https://readrust.net/games-and-graphics/
 -   https://areweguiyet.com/ – does not list winit and glutin yet.
 -   https://rust-lang-nursery.github.io/rust-cookbook/  – has no GUI programming section yet.
 -   https://www.reddit.com/r/rust/comments/bhrp4z/rust_gui_comparison/
