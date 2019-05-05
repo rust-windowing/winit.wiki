@@ -27,19 +27,19 @@ Bindings for [dear imgui](https://github.com/ocornut/imgui).
 winit support code for imgui.
 
 
-## (non-winit) [GTK+](https://www.gtk.org/) based libraries
+## (non-winit) [GTK](https://www.gtk.org/) based libraries
 
-These do _not_ use winit, as GTK+ provides its own windowing facilities. GTK+ itself is licensed under the [GNU LGPL 2.1+](https://gitlab.gnome.org/GNOME/gtk#licensing-terms) (see [COPYING](https://gitlab.gnome.org/GNOME/gtk/blob/master/COPYING)).
+These do _not_ use winit, as GTK provides its own windowing facilities. GTK itself is licensed under the [GNU LGPL 2.1+](https://gitlab.gnome.org/GNOME/gtk#licensing-terms) (see [COPYING](https://gitlab.gnome.org/GNOME/gtk/blob/master/COPYING)).
 
 
 ### [gtk](https://gtk-rs.org/) · <sub>[![crates.io](https://img.shields.io/crates/v/gtk.svg)](https://crates.io/crates/gtk) [![docs.rs](https://docs.rs/gtk/badge.svg)](https://docs.rs/gtk) [![License](https://img.shields.io/crates/l/gtk.svg)](https://github.com/gtk-rs/gtk)</sub>
 
-Bindings for GTK+.
+Bindings for GTK.
 
 
 ### relm · <sub>[![crates.io](https://img.shields.io/crates/v/relm.svg)](https://crates.io/crates/relm) [![docs.rs](https://docs.rs/relm/badge.svg)](https://docs.rs/relm) [![License](https://img.shields.io/crates/l/relm.svg)](https://github.com/antoyo/relm)</sub>
 
-GTK+-based GUI library inspired by Elm.
+GTK-based GUI library inspired by Elm.
 
 
 ## (non-winit) [Qt](https://www.qt.io/) based libraries
