@@ -1,5 +1,7 @@
 This is a list of features and related crates outside [the scope of winit](https://github.com/rust-windowing/winit/blob/master/FEATURES.md) – features that newcomers to winit might expect to be provided by winit itself, and crates that fit well together with winit.
 
+Also see the [list of crates depending on winit at crates.io](https://crates.io/crates/winit/reverse_dependencies).
+
 [GUI programming](#gui-programming) \
 [winit + OpenGL](#winit--opengl) \
 [winit + Vulkan](#winit--vulkan) \
