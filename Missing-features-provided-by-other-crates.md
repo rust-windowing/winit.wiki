@@ -2,6 +2,8 @@ This is a list of features and related crates outside [the scope of winit](https
 
 Also see the [list of crates depending on winit at crates.io](https://crates.io/crates/winit/reverse_dependencies).
 
+For examples of applications using winit, see the [list of software that uses winit](https://github.com/rust-windowing/winit/wiki/Software-that-uses-winit).
+
 [GUI programming](#gui-programming) \
 [winit + OpenGL](#winit--opengl) \
 [winit + Vulkan](#winit--vulkan) \
