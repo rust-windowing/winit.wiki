@@ -17,7 +17,7 @@ Parallel browser engine.
 ![Screenshot](https://servo.org/screenshot.png)
 
 
-# [Spatial Audio Server](https://www.mindbuffer.net/#/spatial-audio-server/) · [![GitHub](https://img.shields.io/github/stars/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server) [![License](https://img.shields.io/github/license/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server)
+# [Spatial Audio Server](https://www.mindbuffer.net/#/spatial-audio-server/) · [![GitHub](https://img.shields.io/github/stars/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server) [![License](https://img.shields.io/badge/license-MPL--2.0-orange.svg)](https://github.com/museumsvictoria/spatial_audio_server/blob/master/README.md#license)
 
 Audio backend for the multi-layered soundscape of the Scienceworks exhibition [_Beyond Perception: Seeing the Unseen_](https://museumsvictoria.com.au/scienceworks/whats-on/beyond-perception-seeing-the-unseen/).
 
