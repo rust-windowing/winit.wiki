@@ -17,7 +17,7 @@ Parallel browser engine.
 ![Screenshot](https://servo.org/screenshot.png)
 
 
-# [Spatial Audio Server](https://www.mindbuffer.net/#/spatial-audio-server/) · [![GitHub](https://img.shields.io/github/stars/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server) [![License](https://img.shields.io/badge/license-MPL--2.0-orange.svg)](https://github.com/museumsvictoria/spatial_audio_server/blob/master/README.md#license)
+# [Spatial Audio Server](https://www.mindbuffer.net/#/spatial-audio-server/) · [![GitHub](https://img.shields.io/github/stars/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server) [![License](https://img.shields.io/badge/license-MPL--2.0-orange.svg)](https://github.com/museumsvictoria/spatial_audio_server/blob/master/README.md#license) [![uses Conrod](https://img.shields.io/badge/uses-Conrod-yellowgreen.svg)](https://github.com/PistonDevelopers/conrod)
 
 Audio backend for the multi-layered soundscape of the Scienceworks exhibition [_Beyond Perception: Seeing the Unseen_](https://museumsvictoria.com.au/scienceworks/whats-on/beyond-perception-seeing-the-unseen/).
 
@@ -29,3 +29,10 @@ Audio backend for the multi-layered soundscape of the Scienceworks exhibition [_
 Generative music engine.
 
 ![Screenshot](https://static1.squarespace.com/static/598bcd9f6b8f5b57cf8691fb/5990f69abf629a9f2459a9fe/5990f7e11e5b6cfb68db95b7/1502672891703/JEN.png?format=2500w)
+
+
+# Chimper · [![GitHub](https://img.shields.io/github/stars/pedrocr/chimper.svg)](https://github.com/pedrocr/chimper) [![License](https://img.shields.io/github/license/pedrocr/chimper.svg)](https://github.com/pedrocr/chimper) [![crates.io](https://img.shields.io/crates/v/chimper.svg)](https://crates.io/crates/chimper) [![uses Conrod](https://img.shields.io/badge/uses-Conrod-yellowgreen.svg)](https://github.com/PistonDevelopers/conrod)
+
+Graphical image viewer.
+
+![Screenshot](https://raw.githubusercontent.com/pedrocr/chimper/master/images/screenshot.png)
