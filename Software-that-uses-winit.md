@@ -3,14 +3,14 @@ This is a list of applications known to use winit, either directly (listing wini
 For libraries using winit, see [Missing features provided by other crates](https://github.com/rust-windowing/winit/wiki/Missing-features-provided-by-other-crates).
 
 
-# Alacritty · [![GitHub](https://img.shields.io/github/stars/jwilm/alacritty.svg)](https://github.com/jwilm/alacritty) [![License](https://img.shields.io/github/license/jwilm/alacritty.svg)](https://github.com/jwilm/alacritty) [![uses glutin](https://img.shields.io/badge/uses-glutin-yellow.svg)](https://github.com/rust-windowing/glutin)
+# Alacritty · [![GitHub](https://img.shields.io/github/stars/jwilm/alacritty.svg)](https://github.com/jwilm/alacritty) [![License](https://img.shields.io/github/license/jwilm/alacritty.svg)](https://github.com/jwilm/alacritty) [![uses glutin](https://img.shields.io/badge/uses-glutin-yellowgreen.svg)](https://github.com/rust-windowing/glutin)
 
 Cross-platform, GPU-accelerated terminal emulator.
 
 ![Screenshot](https://cloud.githubusercontent.com/assets/4285147/21585004/2ebd0288-d06c-11e6-95d3-4a2889dbbd6f.png)
 
 
-# [Servo](https://servo.org/) · [![GitHub](https://img.shields.io/github/stars/servo/servo.svg)](https://github.com/servo/servo) [![License](https://img.shields.io/github/license/servo/servo.svg)](https://github.com/servo/servo) [![uses glutin](https://img.shields.io/badge/uses-glutin-yellow.svg)](https://github.com/rust-windowing/glutin)
+# [Servo](https://servo.org/) · [![GitHub](https://img.shields.io/github/stars/servo/servo.svg)](https://github.com/servo/servo) [![License](https://img.shields.io/github/license/servo/servo.svg)](https://github.com/servo/servo) [![uses glutin](https://img.shields.io/badge/uses-glutin-yellowgreen.svg)](https://github.com/rust-windowing/glutin)
 
 Parallel browser engine.
 
