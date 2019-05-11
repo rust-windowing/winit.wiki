@@ -99,6 +99,7 @@ tinyfiledialogs also provides platform-native dialogs unrelated to files, such a
 
 # Resources related to Rust GUI programming
 
+-   [A Guide to Rust Graphics Libraries (May 2019)](https://wiki.alopex.li/AGuideToRustGraphicsLibraries2019)
 -   Crates in category "GUI" on [crates.io](https://crates.io/categories/gui) and [lib.rs](https://lib.rs/gui).
 -   Crates using keyword "GUI" on [crates.io](https://crates.io/keywords/gui) and [lib.rs](https://lib.rs/keywords/gui).
 -   https://github.com/rust-unofficial/awesome-rust/blob/master/README.md#gui.
