@@ -15,7 +15,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@Osspial]          | M       |       | T     | T       |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
-| [@ryanisaacg]        | T       | T     |       |         |         |       |   M    | 
+| [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@mtak-]            |         |       |       |         |         | T     |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
