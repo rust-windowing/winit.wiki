@@ -1,0 +1,30 @@
+Winit is managed by several people, each with their specialities, and each maintaining a subset of the
+backends of winit. As such, depending on your platform of interest, your contacts will be different.
+
+**If you are willing and able to test or contribute to a platform, please add yourself to this table!**
+If you've added yourself and are no longer able to contribute, feel free to de-list yourself.
+
+This table summarizes who can be contacted in which case, with the following legend:
+
+- `M` - Maintainer: is a main maintainer for this platform
+- `C` - Contributor: can review code and address issues on this platform
+- `T` - Tester: can test this platform
+- ` `: knows nothing of this platform
+
+| Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
+| :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
+| [@Osspial]          | M       |       | T     | T       |         |       |        |
+| [@vberger]          |         |       | T     | M       |         |       |        |
+| [@ryanisaacg]        | T       | T     |       |         |         |       |   M    | 
+| [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
+| [@mtak-]            |         |       |       |         |         | T     |        |
+| [@jdm]              |         | T     |       |         |         |       |        |
+| [@ZeGentzy]         |         |       | T     | T       |         |       |        |
+
+[@Osspial]: https://github.com/Osspial
+[@vberger]: https://github.com/vberger
+[@ryanisaacg]: https://github.com/ryanisaacg
+[@mitchmindtree]: https://github.com/mitchmindtree
+[@jdm]: https://github.com/jdm
+[@mtak-]: https://github.com/mtak-
+[@ZeGentzy]: https://github.com/ZeGentzy
