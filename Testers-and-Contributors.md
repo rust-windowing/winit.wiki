@@ -21,6 +21,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@ZeGentzy]         |         |       | T     | T       |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
+| [@notriddle]        | T       |       | T     |         |         |       |        |
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
@@ -30,3 +31,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@mtak-]: https://github.com/mtak-
 [@ZeGentzy]: https://github.com/ZeGentzy
 [@felixrabe]: https://github.com/felixrabe
+[@notriddle]: https://github.com/notriddle
