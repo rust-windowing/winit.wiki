@@ -22,6 +22,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@ZeGentzy]         |         |       | T     | T       |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
+| [@0xpr03]           |         |       | T     |         |  T      |       |        |
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
