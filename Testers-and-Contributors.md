@@ -33,3 +33,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@ZeGentzy]: https://github.com/ZeGentzy
 [@felixrabe]: https://github.com/felixrabe
 [@notriddle]: https://github.com/notriddle
+[@0xpr03]: https://github.com/0xpr03
