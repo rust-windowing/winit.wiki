@@ -24,6 +24,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           |         |       | T     |         |  T      |       |        |
 | [@murarth]          |         |       | T     |         |         |       |        |
+| [@arthrp]           | T       |       |       |         |         |       |        |
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
@@ -36,3 +37,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@notriddle]: https://github.com/notriddle
 [@0xpr03]: https://github.com/0xpr03
 [@murarth]: https://github.com/murarth
+[@arthrp]: https://github.com/arthrp
