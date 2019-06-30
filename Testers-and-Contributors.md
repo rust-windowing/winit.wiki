@@ -25,6 +25,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@0xpr03]           |         |       | T     |         |  T      |       |        |
 | [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
+| [@FliegendeWurst]   | T (W7)  |       | T     |         |  T (6)  |       |        |
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
@@ -38,3 +39,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@0xpr03]: https://github.com/0xpr03
 [@murarth]: https://github.com/murarth
 [@arthrp]: https://github.com/arthrp
+[@FliegendeWurst]: https://github.com/FliegendeWurst
