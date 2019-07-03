@@ -22,7 +22,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@ZeGentzy]         |         |       | T     | T       |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
-| [@0xpr03]           | T (W7)  |       | T     | (T)     |  T (6,emulator)      |       |        |
+| [@0xpr03]           | T (W7)  |       | T     | (T)     |  T (6; any vers via emulator)      |       |        |
 | [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | T (W7)  |       | T     |         |  T (6)  |       |        |
