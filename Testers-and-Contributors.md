@@ -25,7 +25,9 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6; *via emulator) |       |        |
 | [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
-| [@FliegendeWurst]   | T (W7)  |       | T     |         |  T (6)  |       |        |
+| [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
+
+✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
