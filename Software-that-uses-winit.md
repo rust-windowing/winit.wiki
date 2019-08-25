@@ -36,3 +36,9 @@ Generative music engine.
 Graphical image viewer.
 
 ![Screenshot](https://raw.githubusercontent.com/pedrocr/chimper/master/images/screenshot.png)
+
+# [rx](http://cloudhead.io/rx) · ![GitHub](https://img.shields.io/github/stars/cloudhead/rx.svg)
+
+Modern and extensible pixel editor.
+
+![Screenshot](https://raw.githubusercontent.com/cloudhead/rx/master/screenshots/overview.png)
