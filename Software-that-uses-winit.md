@@ -42,3 +42,9 @@ Graphical image viewer.
 Modern and extensible pixel editor.
 
 ![Screenshot](https://raw.githubusercontent.com/cloudhead/rx/master/screenshots/overview.png)
+
+# [Robo Instructus](https://store.steampowered.com/app/1032170/Robo_Instructus/)
+
+"Robo Instructus is a puzzle game in which players manoeuvre a robot by issuing instructions via a simple programming language."
+
+![Screenshot](https://steamcdn-a.akamaihd.net/steam/apps/1032170/ss_eb5eb6d93ec16387907eac81faca9adacd4d2c80.1920x1080.jpg?t=1566289361)
