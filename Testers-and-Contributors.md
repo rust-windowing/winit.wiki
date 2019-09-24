@@ -26,6 +26,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
+| [@vbogaevsky]       |         | M     |       |         |         |       |        |
 
 ✝: installation currently broken
 
@@ -42,3 +43,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@murarth]: https://github.com/murarth
 [@arthrp]: https://github.com/arthrp
 [@FliegendeWurst]: https://github.com/FliegendeWurst
+[@vbogaevsky]: https://github.com/vbogaevsky
