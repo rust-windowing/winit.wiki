@@ -14,6 +14,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@Osspial]          | M       |       | T     | T       |         |       |        |
+| [@vbogaevsky]       |         | M     |       |         |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
@@ -26,7 +27,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
-| [@vbogaevsky]       |         | M     |       |         |         |       |        |
 
 ✝: installation currently broken
 
