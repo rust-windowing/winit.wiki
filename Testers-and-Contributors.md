@@ -15,6 +15,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@Osspial]          | M       |       |       |         |         |       |        |
 | [@vbogaevsky]       |         | M     |       |         |         |       |        |
+| [@murarth]          |         |       | M     |         |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
@@ -24,7 +25,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6; *via emulator) |       |        |
-| [@murarth]          |         |       | T     |         |         |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 
