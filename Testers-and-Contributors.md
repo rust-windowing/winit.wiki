@@ -21,7 +21,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@mtak-]            |         |       |       |         |         | T     |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
-| [@ZeGentzy]         |         |       | C     | T       |         |       | T      |
+| [@goddessfreya]         |         |       | C     | T       |         |       | T      |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6; *via emulator) |       |        |
@@ -37,7 +37,7 @@ This table summarizes who can be contacted in which case, with the following leg
 [@mitchmindtree]: https://github.com/mitchmindtree
 [@jdm]: https://github.com/jdm
 [@mtak-]: https://github.com/mtak-
-[@ZeGentzy]: https://github.com/ZeGentzy
+[@ZeGentzy]: https://github.com/goddessfreya
 [@felixrabe]: https://github.com/felixrabe
 [@notriddle]: https://github.com/notriddle
 [@0xpr03]: https://github.com/0xpr03
