@@ -37,7 +37,7 @@ This table summarizes who can be contacted in which case, with the following leg
 [@mitchmindtree]: https://github.com/mitchmindtree
 [@jdm]: https://github.com/jdm
 [@mtak-]: https://github.com/mtak-
-[@ZeGentzy]: https://github.com/goddessfreya
+[@goddessfreya]: https://github.com/goddessfreya
 [@felixrabe]: https://github.com/felixrabe
 [@notriddle]: https://github.com/notriddle
 [@0xpr03]: https://github.com/0xpr03
