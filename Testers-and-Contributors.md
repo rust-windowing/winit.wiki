@@ -21,13 +21,14 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@mtak-]            |         |       |       |         |         | T     |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
-| [@goddessfreya]         |         |       | C     | T       |         |       | T      |
+| [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6; *via emulator) |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
+| [@sanboxrunner]     | T       | T     |       |         |         | T     | T      |
 
 ✝: installation currently broken
 
@@ -46,3 +47,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@FliegendeWurst]: https://github.com/FliegendeWurst
 [@vbogaevsky]: https://github.com/vbogaevsky
 [@chelmich]: https://github.com/chelmich
+[@sanboxrunner]: https://github.com/sanboxrunner
