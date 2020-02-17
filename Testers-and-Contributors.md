@@ -28,7 +28,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
-| [@sanboxrunner]     | T       | T     |       |         |         | T     | T      |
+| [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
 
 ✝: installation currently broken
 
@@ -47,4 +47,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@FliegendeWurst]: https://github.com/FliegendeWurst
 [@vbogaevsky]: https://github.com/vbogaevsky
 [@chelmich]: https://github.com/chelmich
-[@sanboxrunner]: https://github.com/sanboxrunner
+[@sanbox-irl]: https://github.com/sanbox-irl
