@@ -17,6 +17,8 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@vbogaevsky]       |         | M     |       |         |         |       |        |
 | [@murarth]          |         |       | M     |         |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
+| [@kchibisov]        |         |       |       | M       |         |       |        |
+| [@dvc94ch]          |         |       |       |         | M       |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@mtak-]            |         |       |       |         |         | T     |        |
@@ -24,17 +26,18 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
-| [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6; *via emulator) |       |        |
+| [@0xpr03]           | T (W7)  |       | T     | (T)     | T (6 via emu) |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
-| [@kchibisov]        |         |       |       | M       |         |       |        |
 
 ✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
 [@vberger]: https://github.com/vberger
+[@kchibisov]: https://github.com/kchibisov
+[@dvc94ch]: https://github.com/dvc94ch
 [@ryanisaacg]: https://github.com/ryanisaacg
 [@mitchmindtree]: https://github.com/mitchmindtree
 [@jdm]: https://github.com/jdm
@@ -49,4 +52,3 @@ This table summarizes who can be contacted in which case, with the following leg
 [@vbogaevsky]: https://github.com/vbogaevsky
 [@chelmich]: https://github.com/chelmich
 [@sanbox-irl]: https://github.com/sanbox-irl
-[@kchibisov]: https://github.com/kchibisov
