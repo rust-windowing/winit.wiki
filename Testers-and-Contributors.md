@@ -32,6 +32,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
 | [@msiglreith]       | T       |       |       |         | C       |       |        |
+
 ✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
