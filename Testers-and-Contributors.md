@@ -31,7 +31,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
-
+| [@msiglreith]       | T       |       |       |         | C       |       |        |
 ✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
@@ -52,3 +52,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@vbogaevsky]: https://github.com/vbogaevsky
 [@chelmich]: https://github.com/chelmich
 [@sanbox-irl]: https://github.com/sanbox-irl
+[@msiglreith]: https://github.com/msiglreith
