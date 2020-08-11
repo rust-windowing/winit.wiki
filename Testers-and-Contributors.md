@@ -19,9 +19,9 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@vberger]          |         |       | T     | M       |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@dvc94ch]          |         |       |       |         | M       |       |        |
+| [@francesca64]      |         |       |       |         | M       | M     |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
-| [@mtak-]            |         |       |       |         |         | T     |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
@@ -39,10 +39,10 @@ This table summarizes who can be contacted in which case, with the following leg
 [@vberger]: https://github.com/vberger
 [@kchibisov]: https://github.com/kchibisov
 [@dvc94ch]: https://github.com/dvc94ch
+[@francesca64]: https://github.com/francesca64
 [@ryanisaacg]: https://github.com/ryanisaacg
 [@mitchmindtree]: https://github.com/mitchmindtree
 [@jdm]: https://github.com/jdm
-[@mtak-]: https://github.com/mtak-
 [@goddessfreya]: https://github.com/goddessfreya
 [@felixrabe]: https://github.com/felixrabe
 [@notriddle]: https://github.com/notriddle
