@@ -34,6 +34,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@msiglreith]       | T       |       |       |         | C       |       |        |
 | [@chrisduerr]       |         | C     | C     |         |         |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
+
 ✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
