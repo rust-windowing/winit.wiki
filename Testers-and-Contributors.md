@@ -33,7 +33,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
 | [@msiglreith]       | T       |       |       |         | C       |       |        |
 | [@chrisduerr]       |         | C     | C     |         |         |       |        |
-
+| [@lberrymage]       |         |       |       | T       |         |       |        |
 ✝: installation currently broken
 
 [@Osspial]: https://github.com/Osspial
@@ -56,3 +56,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@sanbox-irl]: https://github.com/sanbox-irl
 [@msiglreith]: https://github.com/msiglreith
 [@chrisduerr]: https://github.com/chrisduerr
+[@lberrymage]: https://github.com/lberrymage
