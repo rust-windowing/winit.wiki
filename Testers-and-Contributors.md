@@ -34,6 +34,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@msiglreith]       | T       |       |       |         | C       |       |        |
 | [@chrisduerr]       |         | C     | C     |         |         |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
+| [@kaimast]          |         |       |       | T       |         |       |        |
 
 ✝: installation currently broken
 
@@ -58,3 +59,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@msiglreith]: https://github.com/msiglreith
 [@chrisduerr]: https://github.com/chrisduerr
 [@lberrymage]: https://github.com/lberrymage
+[@kaimast]: https://github.com/kaimast
