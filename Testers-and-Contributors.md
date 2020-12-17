@@ -15,6 +15,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@Osspial]          | M       |       |       |         |         |       | T      |
 | [@vbogaevsky]       |         | M     |       |         |         |       |        |
+| [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@murarth]          |         |       | M     |         |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
@@ -60,3 +61,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@chrisduerr]: https://github.com/chrisduerr
 [@lberrymage]: https://github.com/lberrymage
 [@kaimast]: https://github.com/kaimast
+[@ArturKovacs]: https://github.com/ArturKovacs
