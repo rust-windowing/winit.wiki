@@ -21,10 +21,11 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@dvc94ch]          |         |       |       |         | M       |       |        |
 | [@francesca64]      |         |       |       |         | M       | M     |        |
-| [@ryanisaacg]       | T       | T     |       |         |         |       |   M    | 
+| [@ryanisaacg]       | T       | T     |       |         |         |       |   M    |
+| [@goddessfreya]     |         |       | C     | T       |         |       | T      |
+| [@msiglreith]       | T       |       |       |         | C       |       |        | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
-| [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T (W10,7)  |       | T     | (T)     | T (6 via emu) |       |        |
@@ -32,7 +33,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
-| [@msiglreith]       | T       |       |       |         | C       |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
 | [@maroider]         | T (10)  |       |       | T       |         |       |        |
