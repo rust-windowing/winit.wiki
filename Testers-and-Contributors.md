@@ -22,6 +22,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@dvc94ch]          |         |       |       |         | M       |       |        |
 | [@francesca64]      |         |       |       |         | M       | M     |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    |
+| [@maroider]         | C       |       |       | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@msiglreith]       | T       |       |       |         | C       |       |        | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
@@ -35,7 +36,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
-| [@maroider]         | T (10)  |       |       | T       |         |       |        |
 
 ✝: installation currently broken
 
