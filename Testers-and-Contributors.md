@@ -13,7 +13,6 @@ This table summarizes who can be contacted in which case, with the following leg
 
 | Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
-| [@Osspial]          | M       |       |       |         |         |       | T      |
 | [@vbogaevsky]       |         | M     |       |         |         |       |        |
 | [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@murarth]          |         |       | M     |         |         |       |        |
@@ -22,6 +21,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@dvc94ch]          |         |       |       |         | M       |       |        |
 | [@francesca64]      |         |       |       |         | M       | M     |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    |
+| [@Osspial]          | C       |       |       |         |         |       | T      |
 | [@maroider]         | C       |       |       | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@msiglreith]       | T       |       |       |         | C       |       |        | 
