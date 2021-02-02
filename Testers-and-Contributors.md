@@ -24,7 +24,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@Osspial]          | C       |       |       |         |         |       | T      |
 | [@maroider]         | C       |       |       | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
-| [@msiglreith]       | T       |       |       |         | C       |       |        | 
+| [@msiglreith]       | M       |       |       |         | M       |       |        | 
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
