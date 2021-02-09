@@ -29,7 +29,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
-| [@0xpr03]           | T (W10,7)  |       | T     | (T)     | T (6 via emu) |       |        |
+| [@0xpr03]           | T 10,VM for 7  |       | T     | (T)     | T (6 via emu) |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
