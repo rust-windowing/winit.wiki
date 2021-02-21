@@ -19,7 +19,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@murarth]          |         |       | M     |         |         |       |        |
 | [@vberger]          |         |       | T     | M       |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
-| [@dvc94ch]          |         |       |       |         | M       |       |        |
 | [@francesca64]      |         |       |       |         | M       | M     |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   M    |
 | [@Osspial]          | C       |       |       |         |         |       | T      |
