@@ -28,7 +28,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
-| [@0xpr03]           | T 10,7฿ |       | T     |         | T(any via emu) |       |        |
+| [@0xpr03]           | T 10,7฿ |       | T     |         |    T    |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
