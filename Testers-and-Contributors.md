@@ -36,7 +36,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
 
-✝: installation currently broken
+✝: installation currently broken  
 ฿: VM for windows 7, no window transparency
 
 [@Osspial]: https://github.com/Osspial
