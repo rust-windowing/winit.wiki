@@ -8,6 +8,7 @@ This table summarizes who can be contacted in which case, with the following leg
 
 - `M` - Maintainer: is a main maintainer for this platform
 - `C` - Contributor: can review code and address issues on this platform
+- `E` - Expert: Can answer questions and/or give advice about this platform
 - `T` - Tester: can test this platform
 - ` `: knows nothing of this platform
 
@@ -17,13 +18,13 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@vbogaevsky]       |         | M     |       |         |         |       |        |
 | [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@murarth]          |         |       | M     |         |         |       |        |
-| [@vberger]          |         |       | T     | M       |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@francesca64]      |         |       |       |         | M       | M     |        |
-| [@ryanisaacg]       | T       | T     |       |         |         |       |   M    |
 | [@Osspial]          | C       |       |       |         |         |       | T      |
 | [@maroider]         | C       |       |       | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
+| [@vberger]          |         |       | T     | E       |         |       |        |
+| [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |
 | [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
 | [@jdm]              |         | T     |       |         |         |       |        |
 | [@felixrabe]        |         | T     |       |         |         |       |        |
