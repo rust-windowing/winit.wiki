@@ -19,7 +19,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@murarth]          |         |       | M     |         |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
-| [@francesca64]      |         |       |       |         | M       | M     |        |
+| [@francesca64]      |         |       |       |         |         | M     |        |
 | [@Osspial]          | C       |       |       |         |         |       | T      |
 | [@maroider]         | C       |       |       | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
