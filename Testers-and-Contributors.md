@@ -8,7 +8,7 @@ This table summarizes who can be contacted in which case, with the following leg
 
 - `M` - Maintainer: is a main maintainer for this platform
 - `C` - Contributor: can review code and address issues on this platform
-- `E` - Expert: Can answer questions and/or give advice about this platform
+- `E` - Expert: can answer questions and/or give advice about this platform
 - `T` - Tester: can test this platform
 - ` `: knows nothing of this platform
 
