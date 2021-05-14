@@ -21,7 +21,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@francesca64]      |         |       |       |         |         | M     |        |
 | [@Osspial]          | C       |       |       |         |         |       | T      |
-| [@maroider]         | C       |       |       | T       |         |       |        |
+| [@maroider]         | C       |       | T     | T       |         |       |        |
 | [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@vberger]          |         |       | T     | E       |         |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |
