@@ -15,25 +15,16 @@ This table summarizes who can be contacted in which case, with the following leg
 | Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@msiglreith]       | M       |       |       |         | M       |       |        |
-| [@vbogaevsky]       |         | M     |       |         |         |       |        |
 | [@ArturKovacs]      |         | M     |       |         |         |       |        |
-| [@murarth]          |         |       | M     |         |         |       |        |
-| [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@francesca64]      |         |       |       |         |         | M     |        |
-| [@Osspial]          | C       |       |       |         |         |       | T      |
 | [@maroider]         | C       |       | T     | T       |         |       |        |
-| [@goddessfreya]     |         |       | C     | T       |         |       | T      |
 | [@vberger]          |         |       | T     | E       |         |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |
-| [@mitchmindtree]    | T       |       | T     | T       |         |       |        |
-| [@jdm]              |         | T     |       |         |         |       |        |
-| [@felixrabe]        |         | T     |       |         |         |       |        |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T 10,7฿ |       | T     |         |    T    |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
 | [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
-| [@sanbox-irl]       | T       | T     |       |         |         | T     | T      |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
 
