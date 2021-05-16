@@ -27,6 +27,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
+| [@madsmtm]          |         | C     |       |         |         |       |        |
 
 ✝: installation currently broken  
 ฿: VM for windows 7, no window transparency
@@ -55,3 +56,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@kaimast]: https://github.com/kaimast
 [@ArturKovacs]: https://github.com/ArturKovacs
 [@maroider]: https://github.com/maroider
+[@madsmtm]: https://github.com/madsmtm
