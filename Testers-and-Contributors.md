@@ -18,6 +18,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@francesca64]      |         |       |       |         |         | M     |        |
 | [@maroider]         | C       |       | T     | T       |         |       |        |
+| [@madsmtm]          |         | C     |       |         |         |       |        |
 | [@vberger]          |         |       | T     | E       |         |       |        |
 | [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |
 | [@notriddle]        | T       |       | T     |         |         |       |        |
@@ -27,7 +28,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
-| [@madsmtm]          |         | C     |       |         |         |       |        |
 
 ✝: installation currently broken  
 ฿: VM for windows 7, no window transparency
