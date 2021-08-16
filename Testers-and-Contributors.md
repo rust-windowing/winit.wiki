@@ -25,7 +25,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@notriddle]        | T       |       | T     |         |         |       |        |
 | [@0xpr03]           | T 10,7฿ |       | T     |         |    T    |       |        |
 | [@arthrp]           | T       |       |       |         |         |       |        |
-| [@FliegendeWurst]   | ~T (W7)~<sup>✝</sup>  |       | T     |         |  T (6)  |       |        |
 | [@chelmich]         | T       |       | T     |         |         |       |        |
 | [@lberrymage]       |         |       |       | T       |         |       |        |
 | [@kaimast]          |         |       |       | T       |         |       |        |
@@ -47,7 +46,6 @@ This table summarizes who can be contacted in which case, with the following leg
 [@0xpr03]: https://github.com/0xpr03
 [@murarth]: https://github.com/murarth
 [@arthrp]: https://github.com/arthrp
-[@FliegendeWurst]: https://github.com/FliegendeWurst
 [@vbogaevsky]: https://github.com/vbogaevsky
 [@chelmich]: https://github.com/chelmich
 [@sanbox-irl]: https://github.com/sanbox-irl
