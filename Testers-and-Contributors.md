@@ -15,7 +15,6 @@ This table summarizes who can be contacted in which case, with the following leg
 | Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
 | :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
 | [@msiglreith]       | M       |       |       |         | M       |       |        |
-| [@ArturKovacs]      |         | M     |       |         |         |       |        |
 | [@kchibisov]        |         |       |       | M       |         |       |        |
 | [@francesca64]      |         |       |       |         |         | M     |        |
 | [@maroider]         | C       |       | T     | T       |         |       |        |
@@ -52,6 +51,5 @@ This table summarizes who can be contacted in which case, with the following leg
 [@chrisduerr]: https://github.com/chrisduerr
 [@lberrymage]: https://github.com/lberrymage
 [@kaimast]: https://github.com/kaimast
-[@ArturKovacs]: https://github.com/ArturKovacs
 [@maroider]: https://github.com/maroider
 [@madsmtm]: https://github.com/madsmtm
