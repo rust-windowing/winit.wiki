@@ -31,7 +31,7 @@ Bindings for [dear imgui](https://github.com/ocornut/imgui).
 winit support code for imgui.
 
 
-## (non-winit) [GTK](https://linkify.me/HZnUxIm) based libraries
+## (non-winit) [GTK](https://www.gtk.org/) based libraries
 
 These do _not_ use winit, as GTK provides its own windowing facilities. GTK itself is licensed under the [GNU LGPL 2.1+](https://gitlab.gnome.org/GNOME/gtk#licensing-terms) (see [COPYING](https://gitlab.gnome.org/GNOME/gtk/blob/master/COPYING)).
 
@@ -87,7 +87,7 @@ Vulkan backend for gfx-hal.
 
 ### tinyfiledialogs · <sub>[![crates.io](https://img.shields.io/crates/v/tinyfiledialogs.svg)](https://crates.io/crates/tinyfiledialogs) [![docs.rs](https://docs.rs/tinyfiledialogs/badge.svg)](https://docs.rs/tinyfiledialogs) [![License](https://img.shields.io/crates/l/tinyfiledialogs.svg)](https://github.com/jdm/tinyfiledialogs-rs)</sub>
 
-Bindings for the [tinyfiledialogs](https://linkify.me/yWaimma) library.
+Bindings for the [tinyfiledialogs](https://sourceforge.net/projects/tinyfiledialogs/) library.
 
 tinyfiledialogs also provides platform-native dialogs unrelated to files, such as (password) input and color chooser.
 
