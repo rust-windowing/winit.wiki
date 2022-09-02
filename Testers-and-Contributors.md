@@ -12,21 +12,21 @@ This table summarizes who can be contacted in which case, with the following leg
 - `T` - Tester: can test this platform
 - ` `: knows nothing of this platform
 
-| Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  |
-| :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: |
-| [@msiglreith]       | M       |       |       |         | M       |       |        |
-| [@madsmtm]          |         | M     |       |         |         | C     |        |
-| [@kchibisov]        |         |       |       | M       |         |       |        |
-| [@francesca64]      |         |       |       |         |         | M     |        |
-| [@maroider]         | C       |       | T     | T       |         |       |        |
-| [@vberger]          |         |       | T     | E       |         |       |        |
-| [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |
-| [@notriddle]        | T       |       | T     |         |         |       |        |
-| [@0xpr03]           | T 10,7฿ |       | T     |         |    T    |       |        |
-| [@arthrp]           | T       |       |       |         |         |       |        |
-| [@chelmich]         | T       |       | T     |         |         |       |        |
-| [@lberrymage]       |         |       |       | T       |         |       |        |
-| [@kaimast]          |         |       |       | T       |         |       |        |
+| Platform            | Windows | macOS |  X11  | Wayland | Android |  iOS  |  WASM  | KMS/DRM (WIP) |
+| :---                |  :---:  | :---: | :---: |  :---:  |  :---:  | :---: | :----: | :-----------: |
+| [@msiglreith]       | M       |       |       |         | M       |       |        |               |
+| [@madsmtm]          |         | M     |       |         |         | C     |        |               |
+| [@kchibisov]        |         |       |       | M       |         |       |        |               |
+| [@francesca64]      |         |       |       |         |         | M     |        |               |
+| [@maroider]         | C       |       | T     | T       |         |       |        |               |
+| [@vberger]          |         |       | T     | E       |         |       |        |               |
+| [@ryanisaacg]       | T       | T     |       |         |         |       |   E    |               |
+| [@notriddle]        | T       |       | T     |         |         |       |        |               |
+| [@0xpr03]           | T 10,7฿ |       | T     |         |    T    |       |        |               |
+| [@arthrp]           | T       |       |       |         |         |       |        |               |
+| [@chelmich]         | T       |       | T     |         |         |       |        |               |
+| [@lberrymage]       |         |       |       | T       |         |       |        |               |
+| [@kaimast]          |         |       |       | T       |         |       |        |               |
 
 ฿: VM for windows 7, no window transparency
 
