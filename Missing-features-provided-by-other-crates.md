@@ -5,6 +5,7 @@ Also see the [list of crates depending on winit at crates.io](https://crates.io/
 For examples of applications using winit, see the [list of software that uses winit](https://github.com/rust-windowing/winit/wiki/Software-that-uses-winit).
 
 [GUI programming](#gui-programming) \
+[winit + WebGPU](#winit--webgpu) \
 [winit + OpenGL](#winit--opengl) \
 [winit + Vulkan](#winit--vulkan) \
 [winit++](#winit) \
@@ -55,6 +56,12 @@ As of April 2019, no Qt crate seems to be widely used. You might find the follow
 -   DuckDuckGo: [rust lang qt](https://duckduckgo.com/?q=rust+lang+qt)
 -   crates.io: [qt](https://crates.io/search?q=qt)
 -   lib.rs: [qt](https://lib.rs/search?q=qt)
+
+# winit + WebGPU
+
+### wgpu · <sub>[![crates.io](https://img.shields.io/crates/v/wgpu.svg)](https://crates.io/crates/wgpu) [![docs.rs](https://docs.rs/wgpu/badge.svg)](https://docs.rs/wgpu) [![License](https://img.shields.io/crates/l/wgpu.svg)](https://github.com/gfx-rs/wgpu)</sub>
+
+While `wgpu` doesn't provide explicit `winit` support, the two can be linked via their shared dependency, `raw-window-handle`.
 
 
 # winit + OpenGL
