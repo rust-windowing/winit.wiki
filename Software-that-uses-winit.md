@@ -14,7 +14,7 @@ Cross-platform, GPU-accelerated terminal emulator.
 
 Parallel browser engine.
 
-![Screenshot](https://servo.org/screenshot.png)
+![Screenshot](https://servo.org/img/screenshot-servo.png)
 
 
 # [Spatial Audio Server](https://www.mindbuffer.net/#/spatial-audio-server/) · [![GitHub](https://img.shields.io/github/stars/museumsvictoria/spatial_audio_server.svg)](https://github.com/museumsvictoria/spatial_audio_server) [![License](https://img.shields.io/badge/license-MPL--2.0-orange.svg)](https://github.com/museumsvictoria/spatial_audio_server/blob/master/README.md#license) [![uses Conrod](https://img.shields.io/badge/uses-Conrod-yellowgreen.svg)](https://github.com/PistonDevelopers/conrod)
