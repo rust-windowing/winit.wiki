@@ -24,6 +24,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@chelmich]         | T       |       | T     |         |         |       |        |               |
 | [@lberrymage]       |         |       |       | T       |         |       |        |               |
 | [@kaimast]          |         |       |       | T       |         |       |        |               |
+| [@daxpedda]         |         |       | T     |         |         |       |   T    |               |
 
 ฿: VM for windows 7, no window transparency
 
@@ -45,3 +46,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@lberrymage]: https://github.com/lberrymage
 [@kaimast]: https://github.com/kaimast
 [@maroider]: https://github.com/maroider
+[@daxpedda]: https://github.com/daxpedda
