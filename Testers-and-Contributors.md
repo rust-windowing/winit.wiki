@@ -24,7 +24,7 @@ This table summarizes who can be contacted in which case, with the following leg
 | [@chelmich]         | T       |       | T     |         |         |       |        |               |
 | [@lberrymage]       |         |       |       | T       |         |       |        |               |
 | [@kaimast]          |         |       |       | T       |         |       |        |               |
-| [@daxpedda]         |         |       | T     |         |         |       |   T    |               |
+| [@daxpedda]         |         |       | T     |         |         |       |   C    |               |
 
 ฿: VM for windows 7, no window transparency
 
