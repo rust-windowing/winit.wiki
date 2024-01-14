@@ -48,4 +48,4 @@ This table summarizes who can be contacted in which case, with the following leg
 [@maroider]: https://github.com/maroider
 [@daxpedda]: https://github.com/daxpedda
 [@notgull]: https://github.com/notgull
-[@Snowiiii] : https://github.com/Snowiiii
+[@Snowiiii]: https://github.com/Snowiiii
